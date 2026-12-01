@@ -1247,8 +1247,8 @@ main {
   }
 
   .site-header {
-    border-bottom-color: transparent;
-    background: var(--purple-900);
+    border-bottom-color: var(--border);
+    background: var(--surface);
   }
 
   .site-header__inner {
@@ -1265,8 +1265,8 @@ main {
   .brand-mark {
     width: 36px;
     height: 36px;
-    background: #fff;
-    color: var(--purple-900);
+    background: var(--purple-900);
+    color: #fff;
     box-shadow: none;
   }
 
@@ -1275,13 +1275,13 @@ main {
   }
 
   .brand__name {
-    color: #fff;
+    color: var(--ink);
     font-size: 16px;
   }
 
   .brand__division {
     display: block;
-    color: rgba(255, 255, 255, 0.7);
+    color: var(--muted-2);
     font-size: 11px;
   }
 
@@ -1290,14 +1290,14 @@ main {
     place-items: center;
     flex: 0 0 auto;
     margin-left: auto;
-    border-color: rgba(255, 255, 255, 0.24);
-    background: rgba(255, 255, 255, 0.12);
-    color: #fff;
+    border-color: var(--border-strong);
+    background: var(--surface);
+    color: var(--purple-900);
   }
 
   .header-menu-toggle:hover {
-    background: rgba(255, 255, 255, 0.2);
-    border-color: rgba(255, 255, 255, 0.32);
+    background: var(--purple-50);
+    border-color: var(--border-strong);
   }
 
   .header-nav {
@@ -1319,19 +1319,19 @@ main {
     min-height: 42px;
     padding: 0 14px;
     border-radius: 12px;
-    color: #fff;
+    color: var(--purple-900);
     font-size: 14px;
-    background: rgba(255, 255, 255, 0.1);
+    background: transparent;
     white-space: nowrap;
   }
 
   .header-nav__link:hover {
-    background: rgba(255, 255, 255, 0.18);
+    background: var(--purple-50);
   }
 
   .header-nav__link--active,
   .header-nav__link--active:hover {
-    background: #fff;
+    background: var(--purple-100);
     color: var(--purple-900);
   }
 
